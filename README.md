@@ -1,7 +1,8 @@
 # wwcargo-code
 
-Legal pages (EULA + privacy policy) served via GitHub Pages, required for
-the WWCARGO platform's QuickBooks Online app registration with Intuit.
+Legal pages for the WWCARGO billing application: the end-user license
+agreement and the privacy policy. GitHub Pages serves them, and the
+application's QuickBooks Online registration with Intuit points at them.
 
-Part of the WWCARGO billing-automation platform — see the
-[public case study](https://github.com/Lutreras333/wwcargo-billing-platform).
+There is no application code here. The public case study of the system is
+[wwcargo-billing-platform](https://github.com/Lutreras333/wwcargo-billing-platform).
